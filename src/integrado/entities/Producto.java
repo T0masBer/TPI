@@ -2,22 +2,22 @@ package integrado.entities;
 
 public class Producto extends Base{
     private String nombre;
-    private Double precio;
     private String descripcion;
+    private double precio;
     private int stock;
     private String imagen;
-    private Boolean disponible;
+    private boolean disponible;
     private Categoria categoria;
 
-    public Producto(Categoria categoria, String descripcion, Boolean disponible, String imagen, String nombre, Double precio, int stock) {
+    public Producto(String nombre, String descripcion, double precio, int stock, String imagen, boolean disponible, Categoria categoria) {
         super();
-        this.categoria = categoria;
-        this.descripcion = descripcion;
-        this.disponible = disponible;
-        this.imagen = imagen;
         this.nombre = nombre;
+        this.descripcion = descripcion;
         this.precio = precio;
         this.stock = stock;
+        this.imagen = imagen;
+        this.disponible = disponible;
+        this.categoria = categoria;
     }
 
     public String getNombre() {
@@ -36,11 +36,11 @@ public class Producto extends Base{
         this.descripcion = descripcion;
     }
 
-    public Double getPrecio() {
+    public double getPrecio() {
         return precio;
     }
 
-    public void setPrecio(Double precio) {
+    public void setPrecio(double precio) {
         this.precio = precio;
     }
 
@@ -60,11 +60,11 @@ public class Producto extends Base{
         this.imagen = imagen;
     }
 
-    public Boolean getDisponible() {
+    public boolean isDisponible() {
         return disponible;
     }
 
-    public void setDisponible(Boolean disponible) {
+    public void setDisponible(boolean disponible) {
         this.disponible = disponible;
     }
 

@@ -10,8 +10,8 @@ public class Categoria extends Base{
 
     public Categoria(String descripcion, String nombre) {
         super();
-        this.descripcion = descripcion;
         this.nombre = nombre;
+        this.descripcion = descripcion;
     }
 
     public String getDescripcion() {

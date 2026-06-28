@@ -2,9 +2,8 @@ package integrado.entities;
 
 public class DetallePedido extends Base{
     private int cantidad;
-    private Double subTotal;
+    private double subTotal;
     private Producto producto;
-
 
     public DetallePedido(int cantidad, Producto producto) {
         super();
@@ -18,12 +17,12 @@ public class DetallePedido extends Base{
         return cantidad;
     }
 
-    public Producto getProducto() {
-        return producto;
+    public double getSubtotal() {
+        return subTotal;
     }
 
-    public Double getSubTotal() {
-        return subTotal;
+    public Producto getProducto() {
+        return producto;
     }
 
     @Override
