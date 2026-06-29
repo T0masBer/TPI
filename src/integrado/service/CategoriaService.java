@@ -77,5 +77,4 @@ public class CategoriaService {
     public void asociarProducto(Categoria categoria, Producto producto){
         categoria.getProductos().add(producto);
     }
-
 }
