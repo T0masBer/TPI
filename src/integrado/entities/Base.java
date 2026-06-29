@@ -51,6 +51,4 @@ public abstract class Base {
         return id == null ? 0 : id.hashCode();
     }
 
-
-
 }
